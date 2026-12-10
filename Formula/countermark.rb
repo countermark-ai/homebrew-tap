@@ -5,8 +5,8 @@
 # the release's checksums file and tools/release/product.env: do not edit the result by hand.
 # It belongs in a tap (a git repository named homebrew-<something>) as Formula/countermark.rb.
 class Countermark < Formula
-  desc "Command-line client for NexaDev's code security review"
-  homepage "https://nexadev.ai"
+  desc "Security review that shows its work, run from your terminal"
+  homepage "https://countermark.ai"
   version "0.1.0"
   # license: add the licence of the open client here once it is published (none has been chosen yet)
 
