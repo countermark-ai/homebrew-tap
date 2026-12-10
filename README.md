@@ -10,12 +10,13 @@ Pick one:
 
     brew install countermark-ai/tap/countermark
     curl -fsSL https://countermark.ai/install.sh | bash
+    npm install -g countermark
 
 Then check it:
 
     countermark --version
 
-Platforms: macOS and Linux, on Intel (x86-64) and ARM (arm64). Windows is not supported.
+Platforms: macOS and Linux, on Intel (x86-64) and ARM (arm64). Windows is not supported. The npm package needs Node 18 or later.
 
 ## For AI agents
 
